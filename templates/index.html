@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommandations Agricoles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+    <header class="bg-green-600 text-white py-5">
+        <div class="container mx-auto flex items-center justify-center">
+            <!-- Logo -->
+            <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo" class="h-20 mr-6">
+            <!-- Titre et slogan -->
+            <div>
+                <h1 class="text-3xl font-bold">Soutien à l'Agriculture</h1>
+                <p class="text-center mt-2">Soutenir l'agriculture ivoirienne pour un avenir durable.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto mt-10 px-4 pb-10">
+        <div class="bg-white rounded-lg shadow-md p-6 max-w-4xl mx-auto">
+            <h2 class="text-2xl font-semibold mb-6 text-green-700">Formulaire de recommandation</h2>
+            <form action="/recommender" method="POST">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label for="region" class="block text-sm font-medium text-gray-700">Région</label>
+                        <select id="region" name="region" class="mt-1 block w-full p-2 border border-gray-300 rounded-md">
+                            {% for region in regions %}
+                            <option value="{{ region }}">{{ region }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div>
+                        <label for="type_sol" class="block text-sm font-medium text-gray-700">Type de sol</label>
+                        <select id="type_sol" name="type_sol" class="mt-1 block w-full p-2 border border-gray-300 rounded-md">
+                            {% for type_sol in types_sol %}
+                            <option value="{{ type_sol }}">{{ type_sol }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div>
+                        <label for="culture_principale" class="block text-sm font-medium text-gray-700">Culture principale</label>
+                        <select id="culture_principale" name="culture_principale" class="mt-1 block w-full p-2 border border-gray-300 rounded-md">
+                            {% for culture in cultures %}
+                            <option value="{{ culture }}">{{ culture }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div>
+                        <label for="probleme" class="block text-sm font-medium text-gray-700">Problème</label>
+                        <select id="probleme" name="probleme" class="mt-1 block w-full p-2 border border-gray-300 rounded-md">
+                            {% for probleme in problemes %}
+                            <option value="{{ probleme }}">{{ probleme }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div>
+                        <label for="surface" class="block text-sm font-medium text-gray-700">Surface (ha)</label>
+                        <input type="number" id="surface" name="surface" class="mt-1 block w-full p-2 border border-gray-300 rounded-md" value="5.0">
+                    </div>
+                    <div>
+                        <label for="rendement" class="block text-sm font-medium text-gray-700">Rendement (t/ha)</label>
+                        <input type="number" id="rendement" name="rendement" class="mt-1 block w-full p-2 border border-gray-300 rounded-md" value="1.0">
+                    </div>
+                    <div>
+                        <label for="age" class="block text-sm font-medium text-gray-700">Âge de l'exploitant</label>
+                        <input type="number" id="age" name="age" class="mt-1 block w-full p-2 border border-gray-300 rounded-md" value="40">
+                    </div>
+                    <div>
+                        <label for="distance_marche" class="block text-sm font-medium text-gray-700">Distance au marché (km)</label>
+                        <input type="number" id="distance_marche" name="distance_marche" class="mt-1 block w-full p-2 border border-gray-300 rounded-md" value="15">
+                    </div>
+                </div>
+                <div class="mt-6 text-center">
+                    <button type="submit" class="bg-green-600 hover:bg-green-700 text-white py-2 px-6 rounded-md transition-colors">
+                        Obtenir des recommandations
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="py-4 text-center text-sm text-gray-600">
+        <p>© 2025 Soutien à l'Agriculture Ivoirienne - Tous droits réservés</p>
+    </footer>
+</body>
+</html>

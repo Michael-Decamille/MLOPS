@@ -1,0 +1,31 @@
+Agriculteur_ID,Région,Type_Sol,Culture_Principale,Problème,Surface_Hectares,Rendement_Tonnes_Par_Ha,Année_Installation,Formation_Agricole,Accès_Crédit,Culture_Secondaire,Équipement_Mécanisé,Main_Oeuvre,Irrigation,Certification_Bio,Âge_Exploitant,Membre_Coopérative,Distance_Marché_Km,Revenu_Annuel_FCFA,Nombre_Employés
+1,Nord,Argileux,Coton,Faible rendement,12.5,0.8,2008,Non,Limité,Maïs,Non,Familiale,Non,Non,48,Oui,15,3250000,2
+2,Sud,Sableux,Manioc,Maladies,8.3,14.2,2012,Oui,Non,Banane plantain,Non,Familiale,Non,Non,35,Non,8,4800000,3
+3,Centre,Humifère,Cacao,Besoin d'engrais,5.7,0.5,1998,Non,Oui,Café,Non,Mixte,Non,Non,57,Oui,22,2100000,1
+4,Ouest,Limoneux,Riz,Manque d'eau,3.2,1.6,2015,Oui,Non,Maraîchage,Non,Familiale,Partielle,Non,29,Non,12,1850000,0
+5,Nord,Argileux,Maïs,Ravageurs,7.8,1.3,2010,Non,Limité,Sorgho,Non,Familiale,Non,Non,42,Oui,18,2600000,1
+6,Sud,Latéritique,Hévéa,Faible qualité,15.4,0.9,2005,Oui,Oui,Cacao,Oui,Salariée,Non,Non,51,Oui,25,5200000,6
+7,Centre-Ouest,Humifère,Café,Vieillissement plants,6.3,0.4,1995,Non,Non,Banane plantain,Non,Familiale,Non,Non,63,Oui,30,1750000,2
+8,Est,Sableux,Igname,Érosion,4.5,6.8,2017,Non,Non,Manioc,Non,Familiale,Non,Non,33,Non,15,2250000,1
+9,Centre,Humifère,Cacao,Maladies fongiques,9.2,0.6,2001,Oui,Limité,Taro,Non,Mixte,Non,Non,47,Oui,12,3100000,3
+10,Sud-Ouest,Sableux,Palmier à huile,Accès au marché,18.7,2.1,2007,Oui,Oui,Banane,Oui,Salariée,Partielle,Non,44,Oui,35,6800000,8
+11,Nord-Est,Latéritique,Anacarde,Vols de récolte,10.3,0.7,2004,Non,Limité,Igname,Non,Familiale,Non,Non,52,Oui,28,3300000,2
+12,Centre-Nord,Argileux,Sorgho,Sécheresse,5.0,0.8,2009,Non,Non,Arachide,Non,Familiale,Non,Non,39,Non,20,1600000,1
+13,Sud,Humifère,Banane plantain,Ravageurs,3.8,8.5,2016,Oui,Non,Taro,Non,Familiale,Non,Non,31,Non,10,2900000,1
+14,Nord-Ouest,Limoneux,Arachide,Stockage récolte,6.7,1.5,2011,Non,Non,Niébé,Non,Familiale,Non,Non,45,Oui,22,2200000,2
+15,Centre-Est,Sableux,Ananas,Coût intrants,2.9,15.3,2014,Oui,Limité,Papaye,Non,Mixte,Oui,Oui,37,Non,15,3800000,3
+16,Lagunes,Sableux,Cocotier,Maladies,4.2,1.8,2013,Non,Limité,Papaye,Non,Familiale,Non,Non,40,Non,8,2500000,2
+17,Sud,Argileux,Banane dessert,Coût transport,12.7,22.5,2008,Oui,Oui,Ananas,Oui,Salariée,Oui,Non,46,Oui,12,7500000,12
+18,Nord,Ferrugineux,Gombo,Insectes,1.5,3.2,2018,Non,Non,Piment,Non,Familiale,Partielle,Oui,28,Non,6,950000,0
+19,Ouest,Ferralitique,Café,Prix volatils,8.4,0.5,1997,Non,Limité,Avocat,Non,Familiale,Non,Non,55,Oui,28,2300000,3
+20,Centre,Sableux,Maraîchage,Accès à l'eau,2.2,18.5,2016,Oui,Non,Riz,Non,Familiale,Oui,Oui,34,Non,5,3100000,2
+21,Sud-Ouest,Humifère,Cacao,Main d'œuvre,7.8,0.7,2003,Non,Oui,Cola,Non,Mixte,Non,Non,49,Oui,30,2800000,3
+22,Est,Lateritique,Anacarde,Feux de brousse,14.5,0.8,2006,Non,Non,Soja,Non,Familiale,Non,Non,51,Non,35,3100000,4
+23,Nord,Argileux,Coton bio,Certification,5.2,0.7,2011,Oui,Limité,Sésame,Non,Familiale,Non,Oui,36,Oui,20,2700000,2
+24,Centre-Ouest,Humifère,Hévéa,Fluctuation prix,20.3,1.1,2001,Oui,Oui,Café,Oui,Salariée,Non,Non,53,Oui,18,6200000,10
+25,Sud,Sableux,Manioc industriel,Mécanisation,25.6,16.2,2009,Oui,Oui,Maïs,Oui,Salariée,Non,Non,48,Oui,22,8500000,15
+26,Nord-Est,Latéritique,Karité,Transformation,3.0,0.4,2008,Non,Non,Néré,Non,Familiale,Non,Oui,50,Oui,25,1600000,3
+27,Centre,Ferralitique,Cacao,Vieillissement,4.5,0.4,1992,Non,Non,Banane plantain,Non,Familiale,Non,Non,68,Non,20,1200000,1
+28,Ouest,Limoneux,Riz,Oiseaux,7.2,2.3,2014,Oui,Limité,Maïs,Oui,Mixte,Partielle,Non,32,Oui,14,3600000,3
+29,Sud-Ouest,Sableux,Palmier à huile bio,Certification,6.3,1.9,2015,Oui,Oui,Cacao,Non,Mixte,Non,Oui,41,Oui,30,4200000,5
+30,Centre-Est,Argilo-limoneux,Igname,Transport,8.5,7.2,2007,Non,Limité,Manioc,Non,Familiale,Non,Non,44,Non,28,3800000,4

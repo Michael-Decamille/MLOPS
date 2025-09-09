@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommandations de Produits Agricoles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+    <header class="bg-green-600 text-white py-5">
+        <div class="container mx-auto flex items-center justify-center">
+            <!-- Logo -->
+            <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo" class="h-20 mr-6">
+            <!-- Titre et slogan -->
+            <div>
+                <h1 class="text-3xl font-bold">Soutien à l'Agriculture</h1>
+                <p class="text-center mt-2">Soutenir l'agriculture ivoirienne pour un avenir durable.</p>
+            </div>
+        </div>
+    </header>
+    <main class="container mx-auto mt-10 px-4 pb-10">
+        <div class="bg-white rounded-lg shadow-md p-6 max-w-4xl mx-auto">
+            <h2 class="text-2xl font-semibold mb-6 text-green-700">Recommandations personnalisées</h2>
+            
+            <!-- Profil agricole de l'utilisateur -->
+            <div class="mb-8 p-4 bg-green-50 rounded-lg">
+                <h3 class="text-lg font-medium text-green-800 mb-2">Votre profil agricole</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                    <div>
+                        <span class="text-sm text-gray-600">Région:</span>
+                        <p class="font-medium">{{ user_info.region }}</p>
+                    </div>
+                    <div>
+                        <span class="text-sm text-gray-600">Type de sol:</span>
+                        <p class="font-medium">{{ user_info.type_sol }}</p>
+                    </div>
+                    <div>
+                        <span class="text-sm text-gray-600">Culture:</span>
+                        <p class="font-medium">{{ user_info.culture_principale }}</p>
+                    </div>
+                    <div>
+                        <span class="text-sm text-gray-600">Problème:</span>
+                        <p class="font-medium">{{ user_info.probleme }}</p>
+                    </div>
+                    <div>
+                        <span class="text-sm text-gray-600">Surface:</span>
+                        <p class="font-medium">{{ user_info.surface }} ha</p>
+                    </div>
+                    <div>
+                        <span class="text-sm text-gray-600">Rendement:</span>
+                        <p class="font-medium">{{ user_info.rendement }} t/ha</p>
+                    </div>
+                    <div>
+                        <span class="text-sm text-gray-600">Âge:</span>
+                        <p class="font-medium">{{ user_info.age }} ans</p>
+                    </div>
+                    <div>
+                        <span class="text-sm text-gray-600">Distance au marché:</span>
+                        <p class="font-medium">{{ user_info.distance_marche }} km</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Agriculteurs similaires -->
+            <div class="mb-8">
+                <h3 class="text-lg font-medium text-green-800 mb-3">Agriculteurs similaires à votre profil</h3>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full border-collapse border border-gray-300">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="border border-gray-300 px-4 py-2 text-left">ID</th>
+                                <th class="border border-gray-300 px-4 py-2 text-left">Région</th>
+                                <th class="border border-gray-300 px-4 py-2 text-left">Type Sol</th>
+                                <th class="border border-gray-300 px-4 py-2 text-left">Culture</th>
+                                <th class="border border-gray-300 px-4 py-2 text-left">Problème</th>
+                                <th class="border border-gray-300 px-4 py-2 text-left">Surface (ha)</th>
+                                <th class="border border-gray-300 px-4 py-2 text-left">Rendement (t/ha)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for farmer in similar_farmers %}
+                            <tr>
+                                <td class="border border-gray-300 px-4 py-2">{{ farmer.Agriculteur_ID }}</td>
+                                <td class="border border-gray-300 px-4 py-2">{{ farmer.Région }}</td>
+                                <td class="border border-gray-300 px-4 py-2">{{ farmer.Type_Sol }}</td>
+                                <td class="border border-gray-300 px-4 py-2">{{ farmer.Culture_Principale }}</td>
+                                <td class="border border-gray-300 px-4 py-2">{{ farmer.Problème }}</td>
+                                <td class="border border-gray-300 px-4 py-2">{{ farmer.Surface_Hectares }}</td>
+                                <td class="border border-gray-300 px-4 py-2">{{ farmer.Rendement_Tonnes_Par_Ha }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Recommandations de produits -->
+            <div>
+                <h3 class="text-lg font-medium text-green-800 mb-3">Produits recommandés pour vous</h3>
+                <p class="text-sm text-gray-600 mb-4">Ces recommandations sont basées sur votre profil et les expériences d'agriculteurs similaires.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    {% for product in recommendations %}
+                    <div class="border border-gray-200 rounded-lg p-4 hover:shadow-md transition-shadow bg-white">
+                        <div class="flex justify-between items-start">
+                            <h4 class="text-md font-semibold text-green-700">{{ product.Nom_Produit }}</h4>
+                            <span class="text-sm px-2 py-1 bg-gray-100 rounded-full">{{ product.Type }}</span>
+                        </div>
+                        <p class="text-gray-700 mt-2">
+                            <span class="font-medium">Prix:</span> {{ "{:,.0f}".format(product.Prix_FCFA) }} FCFA
+                        </p>
+                        <p class="text-gray-700">
+                            <span class="font-medium">Impact rendement:</span> {{ product.Impact_Rendement }}
+                        </p>
+                        <div class="mt-3 pt-3 border-t border-gray-100">
+                            <p class="text-sm text-gray-600">
+                                <span class="font-medium">Basé sur:</span> {{ product.agriculteur_similaire }}
+                            </p>
+                            <p class="text-sm text-gray-600">
+                                <span class="font-medium">Problème similaire:</span> {{ product.probleme_similaire }}
+                            </p>
+                            <div class="mt-2 w-full bg-gray-200 rounded-full h-2.5">
+                                <div class="bg-green-600 h-2.5 rounded-full" style="width: {{ product.score * 100 }}%"></div>
+                            </div>
+                            <p class="text-xs text-right text-gray-500 mt-1">Pertinence: {{ "%.0f"|format(product.score * 100) }}%</p>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            
+            <!-- Bouton de retour -->
+            <div class="mt-8 text-center">
+                <a href="/" class="inline-block bg-green-600 hover:bg-green-700 text-white py-2 px-6 rounded-md transition-colors">
+                    Retour à l'accueil
+                </a>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="py-4 text-center text-sm text-gray-600">
+        <p>© 2025 Soutien à l'Agriculture Ivoirienne - Tous droits réservés</p>
+    </footer>
+</body>
+</html>

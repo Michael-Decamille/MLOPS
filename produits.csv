@@ -1,0 +1,31 @@
+Produit_ID,Type,Nom_Produit,Région,Adaptation,Prix_FCFA,Disponibilité,Fournisseur,Impact_Rendement,Certification,Durée_Efficacité_Mois,Format,Origine,Date_Homologation,Subvention_État,Mode_Application,Dosage_Recommandé,Surface_Traitable_Ha,Période_Application,Stockage_Max_Mois,Formation_Requise,Délai_Livraison_Jours,Points_Vente,Garantie_Mois,Conditionnement
+1,Semence,Manioc résistant,Sud,Sol sableux,25000,Bonne,CoopAgri,+35%,Oui,36,Boutures,Locale,2018-05-12,Non,Manuel,1000/ha,1,Toute saison,1,Non,7,12,0,Sacs 100 unités
+2,Engrais,Engrais NPK 15-15-15,Centre,Cacao,18500,Moyenne,AgriChem,+20%,Oui,6,Granulés,Importé,2015-02-18,Oui,Épandage,250kg/ha,4,Début saison,24,Non,14,28,0,Sacs 50kg
+3,Technique,Irrigation goutte à goutte,Nord,Faible disponibilité d'eau,125000,Limitée,HydroTech,+45%,Non,60,Kit complet,Importé,2017-09-30,Partielle,Installation pro,NA,0.5,Permanent,NA,Oui,30,5,12,Kit standard
+4,Semence,Maïs hybride M-306,Nord,Sol argileux,32000,Bonne,SemencePlus,+28%,Oui,12,Graines,Locale,2019-11-05,Non,Semoir,25kg/ha,2,Début saison,6,Non,5,18,0,Sachets 5kg
+5,Pesticide,Fongicide Bio-Cacao,Centre,Maladies cacao,15500,Bonne,BioProtect,+15%,Oui,2,Liquide,Locale,2020-01-15,Non,Pulvérisation,2L/ha,5,Mensuel,12,Non,3,25,0,Bidons 5L
+6,Équipement,Séchoir solaire,Sud,Conservation post-récolte,85000,Moyenne,SolarDry,+0%,Non,120,Monté,Mixte,2018-06-22,Non,Installation,NA,NA,Permanent,NA,Non,21,8,24,Unité complète
+7,Engrais,Compost organique,Ouest,Tous types de sol,9000,Bonne,CoopBio,+10%,Oui,4,Granulés,Locale,2016-08-10,Non,Manuel,500kg/ha,2,Début saison,6,Non,10,15,0,Sacs 25kg
+8,Technique,Rotation culturale,Est,Restauration sols,0,Excellente,ANADER,+25%,Non,36,Formation,Locale,NA,Oui,Manuel,NA,Variable,Planifié,NA,Oui,NA,NA,NA,NA
+9,Pesticide,Insecticide naturel neem,Sud,Cultures maraîchères,12500,Limitée,BioProtect,+18%,Oui,1,Liquide,Locale,2019-03-25,Non,Pulvérisation,1.5L/ha,3,Bimensuel,6,Non,7,12,0,Bidons 2L
+10,Semence,Riz NERICA,Ouest,Faible besoin en eau,28000,Moyenne,AfricaRice,+40%,Oui,6,Graines,Régionale,2017-12-05,Oui,Semoir,80kg/ha,1.25,Début saison,12,Non,14,10,0,Sacs 10kg
+11,Équipement,Déshydrateur fruits,Sud-Ouest,Transformation,180000,Limitée,AgroProcess,+0%,Non,120,Assemblé,Importé,2019-05-10,Non,Installation pro,NA,NA,Permanent,NA,Oui,30,4,24,Unité complète
+12,Technique,Agroforesterie,Centre,Cacao durable,15000,Bonne,EcoForest,+5%,Oui,60,Formation + plants,Locale,2018-09-15,Partielle,Assistance pro,NA,1,Planifié,NA,Oui,21,8,NA,Kit démarrage
+13,Semence,Variété anacarde améliorée,Nord-Est,Sol latéritique,45000,Limitée,AnacardePlus,+30%,Oui,240,Plants,Locale,2019-01-20,Non,Manuel,100/ha,1,Saison pluies,1,Non,14,5,6,Sachets 10 plants
+14,Équipement,Système stockage hermétique,Nord,Conservation céréales,65000,Moyenne,GrainSafe,+0%,Oui,60,Monté,Importé,2020-03-12,Non,Auto-installation,NA,NA,Post-récolte,NA,Non,21,8,12,Unité 1 tonne
+15,Pesticide,Biopesticide coton,Nord,Cultures coton bio,22500,Limitée,OrganicFarm,+5%,Oui,1,Liquide,Régionale,2019-06-18,Non,Pulvérisation,2.5L/ha,2,Mensuel,6,Non,10,6,0,Bidons 5L
+16,Engrais,Urée granulée,Nord-Ouest,Céréales,14000,Bonne,AgriChem,+25%,Non,3,Granulés,Importé,2015-07-22,Oui,Épandage,150kg/ha,6.5,Mi-saison,24,Non,7,32,0,Sacs 50kg
+17,Technique,Paillage organique,Sud,Conservation humidité,8000,Excellente,ANADER,+15%,Non,4,Formation + matériel,Locale,NA,Non,Manuel,8T/ha,1.25,Début saison,NA,Non,7,NA,NA,NA
+18,Semence,Igname à haut rendement,Est,Sol sableux,35000,Limitée,SemencePlus,+45%,Oui,12,Tubercules,Locale,2018-11-08,Non,Manuel,10000/ha,0.5,Saison sèche,1,Non,14,8,0,Caisses 50 unités
+19,Équipement,Pulvérisateur à batterie,Centre,Application produits,95000,Moyenne,AgroEquip,+10%,Non,36,Monté,Importé,NA,Non,Manuel,NA,NA,Toute saison,NA,Non,7,22,12,Unité complète
+20,Engrais,Engrais foliaire palmier,Sud-Ouest,Palmier à huile,16500,Bonne,PalmOil+,+18%,Oui,2,Liquide,Importé,2017-04-30,Non,Pulvérisation,5L/ha,4,Trimestriel,12,Non,10,14,0,Bidons 10L
+21,Semence,Haricot vert exportation,Centre,Sol limoneux,56000,Limitée,ExportSeed,+25%,Oui,6,Graines,Importé,2020-02-14,Non,Mécanique,60kg/ha,1,Saison sèche,6,Non,21,6,0,Sachets 1kg
+22,Équipement,Motoculteur polyvalent,Ouest,Petites surfaces,450000,Limitée,MecaAgri,+20%,Non,60,Monté,Importé,NA,Partielle,Formation,NA,5,Toute saison,NA,Oui,45,3,24,Unité complète
+23,Pesticide,Herbicide sélectif riz,Ouest,Rizières,18500,Moyenne,RizPlus,+12%,Non,1,Liquide,Importé,2018-07-12,Non,Pulvérisation,3L/ha,3,Pré-levée,12,Oui,14,18,0,Bidons 5L
+24,Technique,Compostage accéléré,Centre,Toutes cultures,12000,Bonne,EcoFarm,+15%,Oui,12,Formation + starter,Locale,NA,Non,Manuel,NA,Variable,Permanent,NA,Oui,14,10,NA,Kit démarrage
+25,Semence,Papaye solo améliorée,Sud,Sol profond,28000,Limitée,FruitPlus,+40%,Oui,12,Plants,Locale,2019-09-10,Non,Manuel,625/ha,0.5,Toute saison,1,Non,14,6,3,Plateau 25 plants
+26,Engrais,Biofertilisant liquide,Est,Maraîchage,21500,Moyenne,BioGrow,+22%,Oui,3,Liquide,Locale,2020-05-15,Non,Irrigation,20L/ha,2,Bimensuel,6,Non,7,12,0,Bidons 5L
+27,Équipement,Décortiqueuse riz mobile,Nord,Transformation,280000,Limitée,RizTech,+0%,Non,60,Monté,Importé,NA,Partielle,Formation,NA,NA,Post-récolte,NA,Oui,30,5,24,Unité complète
+28,Technique,Pièges à insectes,Nord,Culture bio,35000,Bonne,BioTrap,+8%,Oui,6,Kit complet,Mixte,2019-12-12,Non,Auto-installation,40/ha,2.5,Permanent,24,Non,10,14,6,Kit standard
+29,Semence,Piment résistant sécheresse,Nord,Sol aride,42000,Limitée,AridSeed,+30%,Oui,12,Graines,Régionale,2020-01-20,Non,Manuel,2kg/ha,0.5,Début saison,12,Non,14,8,0,Sachets 100g
+30,Pesticide,Répulsif éléphants naturel,Est,Protection plantations,85000,Limitée,WildProtect,+0%,Oui,3,Liquide + dispositif,Mixte,2019-08-15,Partielle,Périmétrique,NA,10,Mensuel,6,Oui,21,3,6,Kit complet
